@@ -10,11 +10,7 @@ const About = () => {
     <section
       id="about"
       ref={ref}
-      style={{
-        padding: "120px 40px",
-        maxWidth: "1200px",
-        margin: "0 auto",
-      }}
+      style={{ padding: "120px 40px", maxWidth: "1200px", margin: "0 auto" }}
     >
       <motion.div
         initial={{ opacity: 0, y: 40 }}
@@ -27,7 +23,7 @@ const About = () => {
           alignItems: "center",
         }}
       >
-        {/* Left - Image with decoration */}
+        {/* Image Section */}
         <div style={{ position: "relative" }}>
           <div
             style={{
@@ -51,7 +47,7 @@ const About = () => {
             />
           </div>
 
-          {/* Decorative box */}
+          {/* Certificate Card */}
           <div
             style={{
               position: "absolute",
@@ -95,7 +91,7 @@ const About = () => {
             </span>
           </div>
 
-          {/* Top left decoration */}
+          {/* Country Flag */}
           <div
             style={{
               position: "absolute",
@@ -116,7 +112,7 @@ const About = () => {
           </div>
         </div>
 
-        {/* Right - Text */}
+        {/* Text Section */}
         <div>
           <motion.p
             initial={{ opacity: 0 }}
@@ -155,7 +151,7 @@ const About = () => {
                 WebkitTextFillColor: "transparent",
               }}
             >
-              & data
+              and data
             </span>
           </motion.h2>
 
@@ -187,11 +183,11 @@ const About = () => {
             }}
           >
             With certifications in Data Analysis, Data Science, and Software
-            Development from Rwanda's prestigious Digital Talent Program, I am
-            equipped to deliver world-class solutions that make a real impact.
+            Development from Rwanda's Digital Talent Program, I am equipped to
+            deliver world-class solutions that make a real impact.
           </motion.p>
 
-          {/* Info items */}
+          {/* Contact Info */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={inView ? { opacity: 1, y: 0 } : {}}
@@ -203,37 +199,47 @@ const About = () => {
               marginBottom: "32px",
             }}
           >
-            {[
-              { icon: <FiMapPin />, text: "Kigali, Rwanda" },
-              { icon: <FiMail />, text: personalInfo.email },
-            ].map((item, i) => (
-              <div
-                key={i}
-                style={{
-                  display: "flex",
-                  alignItems: "center",
-                  gap: "12px",
-                  color: "#94a3b8",
-                  fontFamily: "DM Sans, sans-serif",
-                  fontSize: "14px",
-                }}
-              >
-                <span style={{ color: "#a78bfa", fontSize: "16px" }}>
-                  {item.icon}
-                </span>
-                {item.text}
-              </div>
-            ))}
+            <div
+              style={{
+                display: "flex",
+                alignItems: "center",
+                gap: "12px",
+                color: "#94a3b8",
+                fontFamily: "DM Sans, sans-serif",
+                fontSize: "14px",
+              }}
+            >
+              <span style={{ color: "#a78bfa", fontSize: "16px" }}>
+                <FiMapPin />
+              </span>
+              Kigali, Rwanda
+            </div>
+
+            <div
+              style={{
+                display: "flex",
+                alignItems: "center",
+                gap: "12px",
+                color: "#94a3b8",
+                fontFamily: "DM Sans, sans-serif",
+                fontSize: "14px",
+              }}
+            >
+              <span style={{ color: "#a78bfa", fontSize: "16px" }}>
+                <FiMail />
+              </span>
+              {personalInfo.email}
+            </div>
           </motion.div>
 
-          {/* Social links */}
+          {/* Social Links */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={inView ? { opacity: 1, y: 0 } : {}}
             transition={{ delay: 0.7 }}
             style={{ display: "flex", gap: "12px" }}
           >
-            
+            <a
               href={personalInfo.github}
               target="_blank"
               rel="noreferrer"
@@ -248,23 +254,13 @@ const About = () => {
                 justifyContent: "center",
                 color: "#94a3b8",
                 fontSize: "18px",
-                transition: "all 0.3s ease",
                 textDecoration: "none",
-              }}
-              onMouseEnter={(e) => {
-                e.currentTarget.style.borderColor = "rgba(167,139,250,0.5)";
-                e.currentTarget.style.color = "#a78bfa";
-                e.currentTarget.style.background = "rgba(167,139,250,0.1)";
-              }}
-              onMouseLeave={(e) => {
-                e.currentTarget.style.borderColor = "rgba(255,255,255,0.1)";
-                e.currentTarget.style.color = "#94a3b8";
-                e.currentTarget.style.background = "rgba(255,255,255,0.03)";
               }}
             >
               <FiGithub />
             </a>
-            
+
+            <a
               href={personalInfo.linkedin}
               target="_blank"
               rel="noreferrer"
@@ -279,18 +275,7 @@ const About = () => {
                 justifyContent: "center",
                 color: "#94a3b8",
                 fontSize: "18px",
-                transition: "all 0.3s ease",
                 textDecoration: "none",
-              }}
-              onMouseEnter={(e) => {
-                e.currentTarget.style.borderColor = "rgba(56,189,248,0.5)";
-                e.currentTarget.style.color = "#38bdf8";
-                e.currentTarget.style.background = "rgba(56,189,248,0.1)";
-              }}
-              onMouseLeave={(e) => {
-                e.currentTarget.style.borderColor = "rgba(255,255,255,0.1)";
-                e.currentTarget.style.color = "#94a3b8";
-                e.currentTarget.style.background = "rgba(255,255,255,0.03)";
               }}
             >
               <FiLinkedin />
