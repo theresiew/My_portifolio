@@ -23,7 +23,6 @@ const About = () => {
           alignItems: "center",
         }}
       >
-        {/* Image Section */}
         <div style={{ position: "relative" }}>
           <div
             style={{
@@ -47,7 +46,6 @@ const About = () => {
             />
           </div>
 
-          {/* Certificate Card */}
           <div
             style={{
               position: "absolute",
@@ -91,7 +89,6 @@ const About = () => {
             </span>
           </div>
 
-          {/* Country Flag */}
           <div
             style={{
               position: "absolute",
@@ -112,7 +109,6 @@ const About = () => {
           </div>
         </div>
 
-        {/* Text Section */}
         <div>
           <motion.p
             initial={{ opacity: 0 }}
@@ -187,7 +183,6 @@ const About = () => {
             deliver world-class solutions that make a real impact.
           </motion.p>
 
-          {/* Contact Info */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={inView ? { opacity: 1, y: 0 } : {}}
@@ -232,7 +227,6 @@ const About = () => {
             </div>
           </motion.div>
 
-          {/* Social Links */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={inView ? { opacity: 1, y: 0 } : {}}

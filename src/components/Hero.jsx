@@ -113,7 +113,6 @@ const Hero = () => {
           width: "100%",
         }}
       >
-        {/* Left Text */}
         <motion.div
           initial={{ opacity: 0, x: -60 }}
           animate={{ opacity: 1, x: 0 }}
@@ -289,7 +288,6 @@ const Hero = () => {
           </motion.div>
         </motion.div>
 
-        {/* Right Photo */}
         <motion.div
           initial={{ opacity: 0, x: 60 }}
           animate={{ opacity: 1, x: 0 }}
@@ -393,7 +391,6 @@ const Hero = () => {
         </motion.div>
       </div>
 
-      {/* Scroll indicator */}
       <div
         className="scroll-bounce"
         style={{
